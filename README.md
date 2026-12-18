@@ -141,3 +141,5 @@ Turning Aviation Data into Actionable Insights with Power BI. ✈️📊
 6.	Screenshots / Demos
 Show what the dashboard looks like.
 Example: 
+<img width="1065" height="594" alt="image" src="https://github.com/user-attachments/assets/721d0110-b4e8-4e1a-ad36-b8868b8b5ef3" />
+
